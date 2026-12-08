@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Management for Brands — Mishram Media</title>
+<meta name="claude:search" content="Landing page for Mishram Media's social media management service for brands and founders in India. A dark cinematic header with a collage of real shoot photos, sliding colour brand logos, the services they offer from strategy and on-ground shoots to editing, posting, creator collaborations and ads. A five-step process timeline, a reel slider beside a phone playing the reels, behind-the-scenes clips, creators, an award, FAQs and a WhatsApp enquiry form. Maroon-and-cream design with scroll and shine animations.">
+<meta name="description" content="Social media management by Mishram Media: we plan, shoot, edit and post your brand's content — one crew, one strategy. Get a free audit on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE   confident, filmy, plain-spoken — a production house that runs your socials
+   IDEA    the page is a shoot day: call sheet → set → edit → post → numbers
+   COLOUR  brand maroon + cream, near-black wine for cinematic bands; brand logos keep their own colours
+   TYPE    Instrument Sans + Instrument Serif italic for one creative phrase per heading */
+:root{--bg:#F5EFE6;--paper:#FBF8F3;--ink:#1D1416;--muted:#6E625D;--line:rgba(29,20,22,.12);--maroon:#7A1E2C;--maroon2:#9A2B3D;--deep:#170A0D;--cream:#F3E6D6;--rose:#E7B9A6;color-scheme:light}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1200px,100% - 2*max(5vw,20px));margin-inline:auto}
+.band{padding:clamp(76px,9vw,132px) 0;position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--maroon);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
+h2{font-weight:600;font-size:clamp(32px,3.7vw,52px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin-top:16px}
+h2 em,h1 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.lead{font-size:clamp(16px,1.25vw,18px);color:var(--muted);max-width:58ch;margin-top:16px}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,5vw,60px)}
+.head .lead{margin:0}
+.dark{background:var(--deep);color:var(--cream)}
+.dark .eyebrow,.dark h2 em{color:var(--rose)}
+.dark .lead{color:rgba(243,230,214,.66)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--cream);color:var(--deep)}
+.btn-line{border:1px solid rgba(243,230,214,.35);color:var(--cream)}
+.btn-line:hover{background:rgba(243,230,214,.1)}
+.btn-maroon{background:var(--maroon);color:#fff}
+.arrow{width:16px;height:16px;flex:none}
+.shine{position:relative;overflow:hidden;isolation:isolate}
+.shine::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.shine:hover::after{transform:translateX(120%)}
+.btn-solid::after,.btn-maroon::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.8) 50%,transparent 65%);transform:translateX(-120%);animation:sweep 4.5s ease-in-out infinite}
+.btn-maroon::after{background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%)}
+@keyframes sweep{0%,60%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+:focus-visible{outline:2px solid var(--maroon2);outline-offset:3px;border-radius:6px}
+/* reveals — only hidden when JS is running */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .unmask>img{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1),scale 1.6s cubic-bezier(.2,.7,.2,1);scale:1.12}
+.js .unmask.in>img{clip-path:inset(0 0 0 0);scale:1}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.words.in .w>span{transform:none}
+@media (max-width:820px){.head{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal,.w>span{opacity:1;transform:none}.js .unmask>img{clip-path:none;scale:1}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="m" viewBox="0 0 64 64"><path d="M14 14l17 21V14l-17 0zM14 14v36h7V27zM33 30l17-16v36h-7V27l-10 10z" fill="currentColor"/><path d="M12 55L52 9" stroke="currentColor" stroke-width="2.5"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3.8" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="1" fill="currentColor"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 3.2a8.7 8.7 0 0 0-7.5 13.1L3.3 20.8l4.6-1.2A8.7 8.7 0 1 0 12 3.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8.2c.2-.4.5-.4.8-.4h.4c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.4 2.3.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5v.4c0 .4-.2.8-.6 1-.6.3-1.4.4-2.4 0-2-.8-3.7-2.4-4.6-4.3-.5-1-.4-1.9-.2-2.4z" fill="currentColor"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M8.5 14.5l7 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1.5 2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 20L20 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-4M12 16V8M17 16v-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="18.5" cy="5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M18 4.2c.2-.4.9-.4 1 .1.1.6-1 .7-.6 1.4" fill="none" stroke="currentColor" stroke-width="1"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 10.5l5-3v9l-5-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M17 14c2.2 0 3.6 1.3 4 3.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M18.5 16.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<!-- cursor: viewfinder brackets -->
+<style>
+.cur{position:fixed;left:0;top:0;z-index:90;pointer-events:none;display:none;transform:translate(-100px,-100px)}
+.cur i{position:absolute;width:9px;height:9px;border:1.5px solid var(--rose);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.cur i:nth-child(1){left:-16px;top:-16px;border-right:0;border-bottom:0}.cur i:nth-child(2){left:7px;top:-16px;border-left:0;border-bottom:0}
+.cur i:nth-child(3){left:-16px;top:7px;border-right:0;border-top:0}.cur i:nth-child(4){left:7px;top:7px;border-left:0;border-top:0}
+.cur b{position:absolute;left:-3px;top:-3px;width:6px;height:6px;border-radius:50%;background:var(--maroon2)}
+.cur.big i:nth-child(1){transform:translate(-8px,-8px)}.cur.big i:nth-child(2){transform:translate(8px,-8px)}.cur.big i:nth-child(3){transform:translate(-8px,8px)}.cur.big i:nth-child(4){transform:translate(8px,8px)}
+.cur em{position:absolute;left:22px;top:12px;font:600 11px/1 "Instrument Sans";font-style:normal;background:var(--maroon);color:#fff;padding:5px 8px;border-radius:6px;opacity:0;transition:opacity .25s;white-space:nowrap}
+.cur.lab em{opacity:1}
+@media (hover:hover) and (pointer:fine){.js .cur{display:block}}
+</style>
+<div class="cur" id="cur" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><em id="curLab"></em></div>
+
+<!-- ============ NAV ============ -->
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.nav .wrap{display:flex;align-items:center;gap:26px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:15px;color:var(--cream)}
+.logo svg{width:26px;height:26px}
+.nav-links{display:flex;gap:24px;margin-left:auto;font-size:14.5px;font-weight:500;color:rgba(243,230,214,.78);white-space:nowrap}
+.nav-links a{position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s}
+.nav-links a:hover{color:#fff}.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-links .back{color:var(--rose);padding-left:22px;border-left:1px solid rgba(243,230,214,.2)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+.nav.solid{background:rgba(23,10,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav.hide{transform:translateY(-100%)}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(243,230,214,.3);color:var(--cream);place-items:center}
+.menu-btn i{display:block;width:16px;height:1.5px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+.drawer{position:fixed;inset:72px 0 auto;z-index:49;background:var(--deep);padding:10px max(5vw,20px) 28px;display:none;flex-direction:column}
+.drawer a{color:var(--cream);font-size:20px;padding:12px 0;border-bottom:1px solid rgba(243,230,214,.1)}
+.drawer a.back{color:var(--rose);font-size:16px;border:0;padding-top:18px}
+.drawer.open{display:flex}
+@media (max-width:1120px){.nav-links,.nav .btn{display:none}.menu-btn{display:grid}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="Mishram Media home"><svg><use href="#m"/></svg>MISHRAM</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a><a href="#process">Process</a><a href="#reels">Reels</a><a href="index.html#people">Worked with</a><a href="index.html#star">Talent management</a><a href="#contact">Contact</a><a href="index.html" class="back">&larr; Back to main site</a>
+    </nav>
+    <a href="#contact" class="btn btn-solid">Get a free audit</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><i></i></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Mobile"><a href="#services">Services</a><a href="#process">Process</a><a href="#reels">Reels</a><a href="index.html#people">Worked with</a><a href="index.html#star">Talent management</a><a href="#contact">Get a free audit</a><a href="index.html" class="back">&larr; Back to main site</a></nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;min-height:100svh;background:radial-gradient(80% 80% at 78% 40%,#3d131b 0%,var(--deep) 64%);color:var(--cream);overflow:hidden;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;padding:130px 0 90px}
+.hero .eyebrow{color:var(--rose)}
+h1{font-weight:600;font-size:clamp(44px,6vw,86px);line-height:1;letter-spacing:-.035em;margin-top:18px;text-wrap:balance}
+h1 em{background:linear-gradient(100deg,var(--rose) 20%,#fff3ea 40%,var(--rose) 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 5s linear infinite;padding-right:.06em}
+.hero p.sub{margin-top:24px;font-size:clamp(16.5px,1.3vw,19px);color:rgba(243,230,214,.74);max-width:44ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.trust{margin-top:40px;display:flex;align-items:center;gap:14px;font-size:13.5px;color:rgba(243,230,214,.58)}
+.trust b{color:var(--cream);font-weight:600}
+.trust .dots{display:flex}
+.trust .dots img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--deep);margin-left:-9px}
+.trust .dots img:first-child{margin-left:0}
+.hero .h-in>*{opacity:0;transform:translateY(22px);animation:hin 1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .h-in>*:nth-child(2){animation-delay:.1s}.hero .h-in>*:nth-child(3){animation-delay:.22s}.hero .h-in>*:nth-child(4){animation-delay:.34s}.hero .h-in>*:nth-child(5){animation-delay:.46s}
+@keyframes hin{to{opacity:1;transform:none}}
+/* collage */
+.collage{position:relative;aspect-ratio:1/1.02;width:100%;max-width:560px;justify-self:end}
+.collage figure{position:absolute;border-radius:18px;overflow:hidden;box-shadow:0 40px 70px -30px #000,0 0 0 1px rgba(243,230,214,.1);translate:var(--tx,0) var(--ty,0);transition:translate .9s cubic-bezier(.2,.7,.2,1);animation:float 7s ease-in-out infinite,pop 1.2s cubic-bezier(.2,.7,.2,1) backwards}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1{left:0;top:7%;width:54%;height:64%;--rot:-3deg;animation-delay:0s,.2s}
+.collage .c2{right:2%;top:0;width:42%;height:44%;--rot:4deg;animation-delay:-2s,.35s}
+.collage .c3{right:0;bottom:4%;width:56%;height:36%;--rot:-1.5deg;animation-delay:-4s,.5s}
+.collage .c4{left:10%;bottom:0;width:34%;height:30%;--rot:3deg;animation-delay:-5.5s,.65s;border:5px solid #F7F1E8}
+@keyframes float{0%,100%{transform:rotate(var(--rot)) translateY(0)}50%{transform:rotate(var(--rot)) translateY(-12px)}}
+@keyframes pop{from{opacity:0;scale:.86}}
+.collage .chip{position:absolute;z-index:4;font:600 11.5px/1 ui-monospace,Menlo,monospace;letter-spacing:.04em;background:rgba(10,3,5,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 10px;border-radius:8px;display:flex;gap:7px;align-items:center;color:var(--cream);white-space:nowrap}
+.rec{left:12px;top:12px;color:#ff9a9a!important}
+.rec i{width:7px;height:7px;border-radius:50%;background:#ff4d4d;animation:blink 1.1s infinite}
+.collage .lbl{left:12px;bottom:12px;font-family:"Instrument Sans",system-ui,sans-serif;font-size:12.5px;letter-spacing:0}
+.vfc{position:absolute;inset:-14px;pointer-events:none;z-index:5}
+.vfc i{position:absolute;width:22px;height:22px;border:1.5px solid rgba(243,230,214,.45)}
+.vfc i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}.vfc i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}.vfc i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}.vfc i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.scroll-hint{position:absolute;left:50%;bottom:22px;z-index:2;translate:-50% 0;width:24px;height:38px;border:1.5px solid rgba(243,230,214,.35);border-radius:14px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:7px;margin-left:-1.5px;border-radius:3px;background:var(--rose);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(-3px)}40%{opacity:1}100%{opacity:0;transform:translateY(10px)}}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;padding:112px 0 70px;gap:44px}.collage{justify-self:center;max-width:460px;width:94%}.scroll-hint{display:none}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="h-in">
+      <p class="eyebrow">Social media management · for brands &amp; founders</p>
+      <h1>Your brand, <em>shot like a film.</em></h1>
+      <p class="sub">We plan, shoot, edit and post your social media — one crew, one strategy, from the first idea to the monthly numbers.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-solid">Get a free audit <svg class="arrow"><use href="#arr"/></svg></a>
+        <a href="#reels" class="btn btn-line"><svg class="arrow"><use href="#play"/></svg> Watch our work</a>
+      </div>
+      <div class="trust">
+        <span class="dots"><img src="media/creators/featured/ali-fazal.webp" alt=""><img src="media/drive/shakti-kapoor-1.webp" alt=""><img src="media/creators/featured/lovekesh-kataria.webp" alt=""><img src="media/drive/prashant-1.webp" alt=""></span>
+        <span><b>100+ brands</b> and <b>500+ creators</b> in our frame</span>
+      </div>
+    </div>
+    <div class="collage" id="collage" aria-label="Photos from Mishram Media brand shoots">
+      <span class="vfc" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <figure class="c1" data-depth="18"><img src="media/drive/tecno-shoot.webp" alt="Mishram crew filming a brand reel at a Tecno store"><span class="chip rec"><i></i>REC <span id="tc">00:00:00</span></span><span class="chip lbl">On set · Tecno</span></figure>
+      <figure class="c2" data-depth="30"><img src="media/drive/jj-communication.webp" alt="Brand shoot for JJ Communication"><span class="chip lbl">JJ Communication</span></figure>
+      <figure class="c3" data-depth="12"><img src="media/drive/podcast-set.webp" alt="Podcast set with lights and cameras"><span class="chip lbl">Podcast day</span></figure>
+      <figure class="c4" data-depth="40"><img src="media/drive/troovy.webp" alt="Shoot at the Troovy office"></figure>
+    </div>
+  </div>
+  <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+
+<!-- counters -->
+<style>
+.counters{background:var(--maroon);color:var(--cream)}
+.counters .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.counters div>div{padding:clamp(24px,3vw,38px) clamp(12px,2vw,26px);border-left:1px solid rgba(243,230,214,.16)}
+.counters div>div:first-child{border-left:0;padding-left:0}
+.counters b{display:block;font-size:clamp(34px,4.2vw,60px);font-weight:600;letter-spacing:-.04em;line-height:1}
+.counters span{font-size:13.5px;color:rgba(243,230,214,.72)}
+@media (max-width:700px){.counters .wrap{grid-template-columns:1fr 1fr}.counters div>div:nth-child(3){border-left:0;padding-left:0}.counters div>div:nth-child(-n+2){border-bottom:1px solid rgba(243,230,214,.16)}}
+</style>
+<section class="counters" aria-label="Mishram Media in numbers">
+  <div class="wrap">
+    <div><b data-c="130" data-s="M+">130M+</b><span>views on a single reel</span></div>
+    <div><b data-c="1000" data-s="+">1,000+</b><span>creator-led videos made</span></div>
+    <div><b data-c="100" data-s="+">100+</b><span>brands worked with</span></div>
+    <div><b data-c="500" data-s="+">500+</b><span>creators in our network</span></div>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<style>
+.brands{background:var(--paper);padding:clamp(60px,7vw,96px) 0 clamp(64px,7vw,100px);border-bottom:1px solid var(--line);overflow:hidden}
+.brands .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.brands h2{margin:0}
+.brands .count{font-size:14px;color:var(--muted)}
+.brands .count b{font-size:28px;color:var(--maroon);font-weight:600;margin-right:6px;letter-spacing:-.02em}
+.rows{display:flex;flex-direction:column;gap:18px;padding:8px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.row{display:flex;gap:18px;width:max-content;animation:mq 46s linear infinite}
+.row.rev{animation-direction:reverse;animation-duration:52s}
+.rows:hover .row{animation-play-state:paused}
+.lc{flex:none;width:clamp(118px,11.5vw,162px);height:clamp(68px,6.2vw,88px);border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:13px 20px;box-shadow:0 2px 0 rgba(29,20,22,.04),0 16px 30px -22px rgba(29,20,22,.35);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s}
+.lc img{max-height:100%;max-width:100%;object-fit:contain}
+.lc:hover{transform:translateY(-6px) scale(1.04);box-shadow:0 18px 36px -18px rgba(122,30,44,.45);border-color:rgba(122,30,44,.35)}
+.lc::after{animation:sheen 6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes sheen{0%,70%{transform:translateX(-120%)}90%,100%{transform:translateX(120%)}}
+</style>
+<section class="brands" aria-label="Brands we've worked with">
+  <div class="wrap top">
+    <h2 class="words">Brands that trusted <em>our lens.</em></h2>
+    <p class="count"><b data-c="100" data-s="+">100+</b>brands, including</p>
+  </div>
+  <div class="rows">
+    <div class="row" id="row1"></div>
+    <div class="row rev" id="row2"></div>
+  </div>
+</section>
+
+<!-- ============ PROBLEMS ============ -->
+<style>
+.probs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.prob{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,2.4vw,26px) clamp(20px,2.2vw,24px) clamp(22px,2.4vw,28px);display:flex;flex-direction:column;gap:12px;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,border-color .5s}
+.prob:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(29,20,22,.5);border-color:rgba(122,30,44,.3)}
+.prob .ic{width:48px;height:48px;border-radius:14px;background:rgba(122,30,44,.08);color:var(--maroon);display:grid;place-items:center}
+.prob .ic svg{width:24px;height:24px}
+.prob q{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;line-height:1.2;quotes:"\201C" "\201D"}
+.prob p{font-size:14.5px;color:var(--muted)}
+.fix{margin-top:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:24px 28px;border-radius:20px;background:var(--deep);color:var(--cream)}
+.fix p{flex:1 1 420px;font-size:clamp(20px,2vw,26px);font-weight:500;letter-spacing:-.01em}
+.fix em{font-family:"Instrument Serif",serif;color:var(--rose)}
+@media (max-width:1000px){.probs{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.probs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="problems">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow reveal">Sound familiar?</p><h2 class="words">Posting every day. <em>Going nowhere.</em></h2></div>
+      <p class="lead reveal">Most brands don't have a content problem. They have a system problem — no plan, no crew, no feedback loop. We hear these four lines every week.</p>
+    </div>
+    <div class="probs">
+      <article class="prob reveal shine"><span class="ic"><svg><use href="#i-cal"/></svg></span><q>We post, but there's no real plan.</q><p>Random posts, festival wishes and product shots — nothing that builds a story people follow.</p></article>
+      <article class="prob reveal shine" style="transition-delay:.08s"><span class="ic"><svg><use href="#i-clock"/></svg></span><q>Nobody has time to shoot.</q><p>The team is busy running the business, so content keeps getting pushed to "next week".</p></article>
+      <article class="prob reveal shine" style="transition-delay:.16s"><span class="ic"><svg><use href="#i-eye"/></svg></span><q>Our reels just don't get views.</q><p>Good product, flat videos. The hook, the pace and the edit aren't built for the feed.</p></article>
+      <article class="prob reveal shine" style="transition-delay:.24s"><span class="ic"><svg><use href="#i-chart"/></svg></span><q>We have no idea what's working.</q><p>Nobody reads the numbers, so nobody knows what to make more of — or what to stop.</p></article>
+    </div>
+    <div class="fix reveal"><p>That's where <em>we come in.</em> One crew for the plan, the shoot, the edit and the numbers.</p><a href="#services" class="btn btn-solid">See what we do <svg class="arrow"><use href="#arr"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<style>
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 56px -32px rgba(29,20,22,.55)}
+.svc .im{aspect-ratio:16/10;overflow:hidden;position:relative}
+.svc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.svc:hover .im img{transform:scale(1.06)}
+.svc .no{position:absolute;left:14px;top:14px;z-index:4;font:600 12px/1 ui-monospace,Menlo,monospace;background:rgba(251,248,243,.92);color:var(--maroon);padding:7px 10px;border-radius:8px}
+.svc .tx{padding:22px 22px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.svc h3{font-size:21px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.svc h3 em{font-family:"Instrument Serif",serif;font-weight:400;color:var(--maroon)}
+.svc p{font-size:15px;color:var(--muted)}
+.svc ul{list-style:none;display:grid;gap:7px;margin-top:8px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px}
+.svc li{display:flex;gap:8px}.svc li svg{width:16px;height:16px;color:var(--maroon);flex:none;margin-top:3px}
+.svc-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--maroon);color:var(--cream);border:0}
+.svc-wide .im{aspect-ratio:auto;min-height:320px}
+.svc-wide .tx{padding:clamp(26px,3.6vw,48px);justify-content:center;gap:12px}
+.svc-wide h3{font-size:clamp(26px,2.8vw,38px)}
+.svc-wide h3 em{color:var(--rose)}
+.svc-wide p{color:rgba(243,230,214,.78);font-size:16px;max-width:52ch}
+.svc-wide ul{border-color:rgba(243,230,214,.25);grid-template-columns:1fr 1fr;font-size:14.5px}
+.svc-wide li svg{color:var(--rose)}
+.svc-wide .ig-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--rose);margin-top:8px;align-self:flex-start;border-bottom:1px solid currentColor}
+.svc-wide .ig-link svg{width:18px;height:18px}
+@media (max-width:1000px){.sv{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.sv{grid-template-columns:1fr}.svc-wide{grid-template-columns:1fr}.svc-wide .im{min-height:0;aspect-ratio:4/3.4}.svc-wide ul{grid-template-columns:1fr}}
+</style>
+<section class="band services" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow reveal">What we do</p><h2 class="words">Everything your socials need. <em>Under one roof.</em></h2></div>
+      <p class="lead reveal">No juggling a freelancer, an editor and an ads person. Strategy, camera, edit suite, creators and performance — handled by one team that talks to each other.</p>
+    </div>
+    <div class="sv" id="sv"></div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<style>
+.p-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:start}
+.p-side{position:sticky;top:110px}
+.p-side .lead{margin-top:18px}
+.p-side .btn{margin-top:28px}
+.steps{list-style:none;position:relative;display:grid;gap:18px;padding-left:64px}
+.steps::before,.steps::after{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line);border-radius:2px}
+.steps::after{background:var(--maroon);bottom:auto;height:var(--bh,0px);transition:height .2s linear}
+.step{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 26px 24px;transition:border-color .5s,box-shadow .5s}
+.step .dot{position:absolute;left:-64px;top:20px;width:44px;height:44px;border-radius:50%;background:var(--bg);border:2px solid var(--line);display:grid;place-items:center;font-weight:600;font-size:15px;font-family:"Instrument Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--muted);transition:background .5s,color .5s,border-color .5s,transform .5s}
+.step.on .dot{background:var(--maroon);border-color:var(--maroon);color:#fff;transform:scale(1.08)}
+.step.on{border-color:rgba(122,30,44,.3);box-shadow:0 24px 44px -32px rgba(122,30,44,.6)}
+.step h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.step h3 em{font-family:"Instrument Serif",serif;font-weight:400;color:var(--maroon)}
+.step p{font-size:15px;color:var(--muted);margin-top:6px}
+.step .get{margin-top:14px;display:flex;gap:10px;align-items:flex-start;font-size:14px;background:rgba(122,30,44,.06);border-radius:12px;padding:10px 14px}
+.step .get b{flex:none;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--maroon);margin-top:2px}
+@media (max-width:860px){.p-grid{grid-template-columns:1fr}.p-side{position:static}.steps{padding-left:52px}.step .dot{left:-52px;width:38px;height:38px;font-size:14px}.steps::before,.steps::after{left:18px}.step{padding:20px}}
+</style>
+<section class="band" id="process">
+  <div class="wrap p-grid">
+    <div class="p-side">
+      <p class="eyebrow reveal">How it works</p>
+      <h2 class="words">From brief to <em>"it's trending."</em></h2>
+      <p class="lead reveal">Five steps, every month. You always know what's being made, when it's going live and how it did.</p>
+      <a href="#contact" class="btn btn-maroon reveal">Start with step one <svg class="arrow"><use href="#arr"/></svg></a>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<!-- ============ MONTHLY ============ -->
+<style>
+.month{border-radius:28px;background:var(--maroon);color:var(--cream);padding:clamp(28px,4.5vw,60px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:clamp(28px,4vw,60px);align-items:center;position:relative;overflow:hidden}
+.month::before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:1px solid rgba(243,230,214,.14);box-shadow:0 0 0 40px rgba(243,230,214,.03),0 0 0 90px rgba(243,230,214,.025)}
+.month .eyebrow{color:var(--rose)}
+.month h2{color:var(--cream)}
+.month h2 em{color:var(--rose)}
+.month .small{font-size:14px;color:rgba(243,230,214,.7);margin-top:16px;max-width:36ch}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.checks li{display:flex;gap:14px;align-items:flex-start;background:rgba(0,0,0,.14);border:1px solid rgba(243,230,214,.12);border-radius:16px;padding:16px 18px;transition:background .4s,transform .4s}
+.checks li:hover{background:rgba(0,0,0,.24);transform:translateY(-3px)}
+.checks .tick{flex:none;width:28px;height:28px;border-radius:50%;background:var(--cream);color:var(--maroon);display:grid;place-items:center;scale:0;transition:scale .6s cubic-bezier(.3,1.6,.5,1)}
+.checks li.in .tick,html:not(.js) .checks .tick{scale:1}
+.checks .tick svg{width:16px;height:16px}
+.checks b{display:block;font-weight:600;font-size:15.5px;color:var(--cream)}
+.checks small{display:block;font-size:13.5px;color:rgba(243,230,214,.72)}
+@media (max-width:900px){.month{grid-template-columns:1fr}}
+@media (max-width:560px){.checks{grid-template-columns:1fr}}
+</style>
+<section class="band" style="padding-top:0" id="monthly">
+  <div class="wrap">
+    <div class="month reveal">
+      <div>
+        <p class="eyebrow">Every month</p>
+        <h2 class="words">What lands on <em>your table.</em></h2>
+        <p class="small">Scope is shaped around your goals. We recommend the right mix after your free audit.</p>
+      </div>
+      <ul class="checks" id="checks"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REELS ============ -->
+<style>
+.r-grid{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.phone{border-radius:40px;padding:9px;background:#0b0406;box-shadow:0 0 0 1px rgba(243,230,214,.14),0 40px 80px -30px #000;position:relative}
+.phone::before{content:"";position:absolute;left:50%;top:18px;width:74px;height:20px;margin-left:-37px;border-radius:12px;background:#0b0406;z-index:3}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:32px;background:#000}
+.phone .tag{position:absolute;left:22px;top:48px;font-size:12px;font-weight:600;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);padding:6px 10px;border-radius:999px;display:flex;gap:6px;align-items:center;z-index:2}
+.phone .tag i{width:7px;height:7px;border-radius:50%;background:#ff4d4d;animation:blink 1.2s infinite}
+.sound{position:absolute;right:20px;bottom:20px;min-height:40px;padding:0 14px;border-radius:999px;background:rgba(243,230,214,.92);color:var(--deep);font-weight:600;font-size:13px;z-index:2;display:flex;align-items:center;gap:6px}
+.p-cap{margin-top:16px;font-size:14px;color:rgba(243,230,214,.62);text-align:center}
+.p-cap b{color:var(--cream);font-weight:600}
+.r-cards{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 4px}.r-cards::-webkit-scrollbar{display:none}
+.r-cards .r-card{flex:none;width:calc((100% - 28px)/3);scroll-snap-align:start}
+.r-nav{display:flex;gap:10px;align-items:center;margin-top:18px;flex-wrap:wrap}.r-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(243,230,214,.25);display:grid;place-items:center;transition:background .3s}.r-nav button:hover{background:rgba(243,230,214,.12)}.r-nav svg{width:18px;height:18px}.r-nav span{font-size:13.5px;color:rgba(243,230,214,.55);margin-left:6px}
+.r-prog{flex:1 1 120px;height:2px;background:rgba(243,230,214,.14);border-radius:2px;overflow:hidden;margin-left:10px}.r-prog i{display:block;height:100%;width:0;background:var(--rose);transition:width .4s}
+.r-card{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#2a1216;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.r-card:hover{transform:translateY(-6px)}
+.r-card img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform 1.2s,opacity .4s}
+.r-card:hover img{transform:scale(1.06);opacity:1}
+.r-card .grad{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,transparent 50%,rgba(10,3,5,.9))}
+.r-meta{position:absolute;left:14px;right:14px;bottom:12px;z-index:2}
+.r-meta b{font-size:14.5px;font-weight:600;line-height:1.3;display:block}
+.r-views{position:absolute;top:12px;left:12px;z-index:2;display:flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);padding:5px 9px;border-radius:999px}
+.r-views svg{width:12px;height:12px}
+.r-play{position:absolute;left:50%;top:45%;z-index:2;width:52px;height:52px;margin:-26px;border-radius:50%;background:rgba(243,230,214,.9);color:var(--deep);display:grid;place-items:center;transform:scale(.7);opacity:0;transition:.4s}
+.r-play svg{width:20px;height:20px}
+.r-card:hover .r-play{transform:none;opacity:1}
+.r-more{margin-top:20px;font-size:14px;color:rgba(243,230,214,.6)}
+.r-more a{color:var(--cream);border-bottom:1px solid rgba(243,230,214,.4)}
+@media (max-width:900px){.r-grid{grid-template-columns:1fr}.phone{max-width:300px;width:100%;margin:0 auto}.r-cards .r-card{width:calc((100% - 14px)/2)}}
+</style>
+<section class="dark band" id="reels">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow reveal">Now playing</p><h2 class="words">Reels that <em>broke the feed.</em></h2></div>
+      <p class="lead reveal">Brand stories, founder content and skits — each one written, shot and edited by the Mishram crew. Tap a reel to watch it on Instagram.</p>
+    </div>
+    <div class="r-grid">
+      <div class="reveal">
+        <div class="phone">
+          <video id="showreel" src="media/reels/reel-Dc_2t0PzwSj.mp4" poster="media/reels/reel-Dc_2t0PzwSj.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Reel with Ali Fazal for Mirzapur: The Movie"></video>
+          <span class="tag"><i></i>With Ali Fazal · 172K views</span>
+          <button class="sound" id="soundBtn" aria-pressed="false">Sound on</button>
+        </div>
+        <p class="p-cap"><b>Aa jaao sab Mirzapur dekhne</b> — a reel with Ali Fazal, made by our crew.</p>
+      </div>
+      <div>
+        <div class="r-cards" id="reelCards" tabindex="0" role="region" aria-label="Reels by the Mishram crew — use arrow keys to scroll"></div>
+        <div class="r-nav"><button id="rPrev" aria-label="Previous reels"><svg style="transform:scaleX(-1)"><use href="#arr"/></svg></button><button id="rNext" aria-label="Next reels"><svg><use href="#arr"/></svg></button><span id="rHint">15 reels · slides on its own, hover to pause</span><span class="r-prog" aria-hidden="true"><i id="rProg"></i></span></div>
+        <p class="r-more reveal">More on <a href="https://instagram.com/mishram.media" target="_blank" rel="noopener">@mishram.media</a> and <a href="https://instagram.com/filmybande" target="_blank" rel="noopener">@filmybande</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BEHIND THE LENS ============ -->
+<style>
+.lens{background:#0f0507;color:var(--cream);overflow:hidden}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.clips figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:9/12;background:#000}
+.clips video{width:100%;height:100%;object-fit:cover}
+.clips figcaption{position:absolute;left:12px;bottom:12px;font-size:13px;font-weight:600;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);padding:6px 11px;border-radius:999px;display:flex;gap:7px;align-items:center}
+.clips figcaption::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff4d4d;animation:blink 1.2s infinite}
+@media (max-width:700px){.clips{grid-template-columns:1fr 1fr}.clips figure:last-child{display:none}}
+.roll{display:flex;flex-direction:column;gap:18px;margin-top:44px;padding:10px 0}
+.roll-row{display:flex;gap:18px;width:max-content;animation:mq 70s linear infinite}
+.roll-row.rev{animation-direction:reverse;animation-duration:80s}
+.roll:hover .roll-row{animation-play-state:paused}
+.print{flex:none;background:#F7F1E8;padding:10px 10px 0;border-radius:6px;width:clamp(180px,18vw,250px);transform:rotate(var(--r,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.print:hover{transform:rotate(0) scale(1.05)}
+.print img{width:100%;aspect-ratio:1/1.12;object-fit:cover;border-radius:2px}
+.print p{font-family:"Instrument Serif",serif;font-style:italic;color:var(--ink);font-size:17px;padding:10px 4px 12px;text-align:center}
+</style>
+<section class="lens dark band" id="lens">
+  <div class="wrap head">
+    <div><p class="eyebrow reveal">Behind the lens</p><h2 class="words">Our own crew. <em>On your set.</em></h2></div>
+    <p class="lead reveal">We don't outsource the shoot. The people who plan your content are the ones holding the camera — at your store, office, studio or on location.</p>
+  </div>
+  <div class="wrap clips reveal">
+    <figure><video src="media/reels/clip-IMG_5024.mp4" poster="media/reels/clip-IMG_5024.jpg" muted loop playsinline preload="none"></video><figcaption>On set with Ali Fazal</figcaption></figure>
+    <figure><video src="media/reels/clip-IMG_5974.mp4" poster="media/reels/clip-IMG_5974.jpg" muted loop playsinline preload="none"></video><figcaption>Rolling with Shakti Kapoor</figcaption></figure>
+    <figure><video src="media/reels/clip-IMG_5033.mp4" poster="media/reels/clip-IMG_5033.jpg" muted loop playsinline preload="none"></video><figcaption>Barber-shop shoot, Ali Fazal</figcaption></figure>
+  </div>
+  <div class="roll" data-cursor="PAUSE">
+    <div class="roll-row" id="roll1"></div>
+    <div class="roll-row rev" id="roll2"></div>
+  </div>
+</section>
+
+<!-- ============ PROOF ============ -->
+<style>
+.c-row{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;perspective:900px}
+.c-row figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4.2;transition:transform .5s cubic-bezier(.2,.7,.2,1);background:#e7dfd5}
+.c-row img{width:100%;height:100%;object-fit:cover}
+.c-row figcaption{position:absolute;inset:auto 0 0;z-index:4;padding:28px 12px 10px;color:#fff;font-size:13.5px;font-weight:600;background:linear-gradient(transparent,rgba(15,6,8,.78))}
+.w-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(56px,7vw,96px)}
+.award{border-radius:22px;overflow:hidden;position:relative}
+.award img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:center 30%}
+.award figcaption{position:absolute;left:16px;bottom:16px;z-index:4;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);padding:10px 14px;border-radius:12px;font-size:13.5px;font-weight:500}
+.prize{display:flex;gap:16px;align-items:center;margin-top:26px;padding:16px 18px;border-radius:16px;background:var(--paper);border:1px solid var(--line)}
+.prize img{width:84px;height:56px;border-radius:8px;object-fit:cover;flex:none}
+.prize b{font-weight:600;font-size:17px}.prize span{display:block;font-size:13.5px;color:var(--muted)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.duo div{padding:16px 18px;border-radius:16px;border:1px solid var(--line)}
+.duo b{display:block;font-size:clamp(30px,3vw,42px);font-weight:600;letter-spacing:-.03em;line-height:1.05;color:var(--maroon)}
+.duo span{font-size:13.5px;color:var(--muted)}
+.tl{list-style:none;display:flex;margin-top:24px;border-top:1px dashed var(--line);padding-top:16px;flex-wrap:wrap;gap:12px 0}
+.tl li{flex:1;min-width:120px;font-size:13.5px;color:var(--muted);padding-right:12px}
+.tl b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+@media (max-width:1000px){.c-row{grid-template-columns:repeat(4,minmax(0,1fr))}.c-row figure:nth-child(n+5){display:none}}
+@media (max-width:820px){.w-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.c-row{grid-template-columns:repeat(2,minmax(0,1fr))}.c-row figure:nth-child(n+5){display:block}.c-row figure:nth-child(7){display:none}}
+</style>
+<section class="band" id="proof">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow reveal">Proof, not promises</p><h2 class="words">In the frame with <em>names you know.</em></h2></div>
+      <p class="lead reveal">Actors, creators and personalities we've shot, collaborated and made content with — the same people we can bring into your brand's story.</p>
+    </div>
+    <div class="c-row" id="cRow"></div>
+    <div class="w-grid">
+      <figure class="award unmask shine"><img src="media/drive/award-stage.webp" alt="Prashant Mishra receiving the Best Digital Marketing Agency award on stage" loading="lazy"><figcaption>NUFEW award night</figcaption></figure>
+      <div>
+        <p class="eyebrow reveal">Recognition</p>
+        <h2 class="words">Best Digital Marketing Agency, <em>NUFEW 2024–25.</em></h2>
+        <p class="lead reveal">Awards aren't why we make content — but it's good to know the work gets noticed.</p>
+        <div class="prize reveal shine"><img src="media/recognition/award-banner.webp" alt="" loading="lazy"><div><b>Best Digital Marketing Agency</b><span>NUFEW · 2024–25</span></div></div>
+        <div class="duo reveal"><div><b data-c="40" data-s="M+">40M+</b><span>views on a single branded video</span></div><div><b data-c="130" data-s="M+">130M+</b><span>views on a single reel</span></div></div>
+        <ol class="tl reveal">
+          <li><b>2021</b>Started as Starcrown Media</li>
+          <li><b>2024–25</b>Best Digital Marketing Agency, NUFEW</li>
+          <li><b>2025</b>Became Mishram.Media</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<style>
+.why{background:var(--paper);border-block:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff}
+.why-c{padding:clamp(24px,2.6vw,34px);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:12px;position:relative;transition:background .5s}
+.why-c:first-child{border-left:0}
+.why-c:hover{background:#FDF6F1}
+.why-c .k{font-family:"Instrument Serif",serif;font-style:italic;font-size:46px;line-height:1;color:var(--maroon)}
+.why-c h3{font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.why-c p{font-size:14.5px;color:var(--muted)}
+.why-c .ic{width:40px;height:40px;color:var(--maroon)}
+.why-c::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--maroon);transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.why-c:hover::before{width:100%}
+@media (max-width:1000px){.why-grid{grid-template-columns:1fr 1fr}.why-c:nth-child(3){border-left:0}.why-c:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:560px){.why-grid{grid-template-columns:1fr}.why-c{border-left:0;border-bottom:1px solid var(--line)}.why-c:last-child{border-bottom:0}}
+</style>
+<section class="band why" id="why">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow reveal">Why Mishram</p><h2 class="words">A production house <em>that reads the numbers.</em></h2></div>
+      <p class="lead reveal">Plenty of agencies can post. Few can write, shoot, cast and edit a reel — and then tell you exactly why it worked.</p>
+    </div>
+    <div class="why-grid">
+      <article class="why-c reveal"><svg class="ic"><use href="#i-cam"/></svg><h3>Made by makers</h3><p>Our founder makes content himself as <a href="https://instagram.com/filmybande" target="_blank" rel="noopener" style="color:var(--maroon);font-weight:600">@filmybande</a> — his own reels have hit 10.1M and 2M views. We practise what we post.</p></article>
+      <article class="why-c reveal" style="transition-delay:.08s"><svg class="ic"><use href="#i-users"/></svg><h3>Creator network, built in</h3><p>500+ creators worked with. When your brand needs a face, a collab or a campaign, we already know who fits.</p></article>
+      <article class="why-c reveal" style="transition-delay:.16s"><svg class="ic"><use href="#i-loop"/></svg><h3>One crew, idea to analytics</h3><p>The people who plan it, shoot it, edit it and report on it sit in the same room. Nothing gets lost in hand-offs.</p></article>
+      <article class="why-c reveal" style="transition-delay:.24s"><svg class="ic"><use href="#i-spark"/></svg><h3>Filmy eye, performance mindset</h3><p>We frame every reel like a scene — then we test, boost what works and drop what doesn't.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<style>
+.f-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:start}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .4s,background .4s}
+.faq details[open]{border-color:rgba(122,30,44,.3);background:#fff}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:600;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;position:relative;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);transition:background .4s,border-color .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:currentColor}
+.faq summary i::after{transform:rotate(90deg);transition:transform .4s}
+.faq details[open] summary i{background:var(--maroon);border-color:var(--maroon);color:#fff;transform:rotate(180deg)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .ans{padding:0 22px 22px;color:var(--muted);font-size:15.5px;max-width:62ch}
+.faq details[open] .ans{animation:ans .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes ans{from{opacity:0;transform:translateY(-8px)}}
+@media (max-width:860px){.f-grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap f-grid">
+    <div>
+      <p class="eyebrow reveal">FAQ</p>
+      <h2 class="words">Questions, <em>answered.</em></h2>
+      <p class="lead reveal">Still curious? Message us on WhatsApp — a real person from the team replies.</p>
+      <a href="https://wa.me/919548278558" target="_blank" rel="noopener" class="btn btn-maroon reveal" style="margin-top:26px"><svg class="arrow"><use href="#wa"/></svg> Ask on WhatsApp</a>
+    </div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:start}
+.c-list{list-style:none;margin-top:30px;display:flex;flex-direction:column;gap:14px;font-size:17px}
+.c-list span{display:block;font-size:12.5px;color:rgba(243,230,214,.5)}
+.c-list a:hover{color:#fff}
+.next{margin-top:30px;border-top:1px solid rgba(243,230,214,.12);padding-top:22px;list-style:none;display:grid;gap:14px;font-size:14.5px;color:rgba(243,230,214,.75)}
+.next li{display:flex;gap:12px}.next b{color:var(--rose);font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:20px;line-height:1.1;flex:none;width:22px}
+.next strong{display:block;color:var(--cream);font-weight:600}
+form{background:rgba(243,230,214,.05);border:1px solid rgba(243,230,214,.12);border-radius:22px;padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:14px}
+.seg{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:999px;background:rgba(243,230,214,.08)}
+.seg button{min-height:42px;border-radius:999px;font-weight:600;font-size:14.5px;color:rgba(243,230,214,.7);transition:.3s}
+.seg button.on{background:var(--cream);color:var(--deep)}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:rgba(243,230,214,.7)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--cream);background:rgba(0,0,0,.25);border:1px solid rgba(243,230,214,.16);border-radius:12px;padding:12px 14px;min-height:48px;width:100%;transition:border-color .3s}
+select option{color:#000}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose)}
+.bad{border-color:#E7896F}
+.note{font-size:13px;color:rgba(243,230,214,.55);text-align:center}
+@media (max-width:820px){.c-grid{grid-template-columns:1fr}}
+</style>
+<section class="dark band" id="contact">
+  <div class="wrap c-grid">
+    <div>
+      <p class="eyebrow reveal">Free audit</p>
+      <h2 class="words">Let's get your brand <em>on camera.</em></h2>
+      <p class="lead reveal">Tell us about your brand and where you are on social today. We'll come back on WhatsApp with a free audit call.</p>
+      <ul class="c-list reveal">
+        <li><span>WhatsApp</span><a href="https://wa.me/919548278558" target="_blank" rel="noopener">+91 95482 78558</a></li>
+        <li><span>Email</span><a href="mailto:info@mishram.media">info@mishram.media</a></li>
+        <li><span>Instagram</span><a href="https://instagram.com/mishram.media" target="_blank" rel="noopener">@mishram.media</a></li>
+      </ul>
+      <ol class="next reveal">
+        <li><b>1</b><span><strong>We look at your socials</strong>What's working, what isn't, and what your competitors are doing.</span></li>
+        <li><b>2</b><span><strong>A free audit call</strong>We walk you through what we found — no obligation.</span></li>
+        <li><b>3</b><span><strong>A clear plan</strong>What we'll make, how often, and what it costs.</span></li>
+      </ol>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <div class="seg" role="radiogroup" aria-label="I am a"><button type="button" data-w="brand" role="radio" aria-checked="true" class="on">I'm a brand</button><button type="button" data-w="founder" role="radio" aria-checked="false">I'm a founder</button></div>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label><span id="hLbl">Brand / company</span><input name="handle" placeholder="Brand name or @instagram"></label>
+      <label>What do you need?<select name="need" id="need"></select></label>
+      <label>Anything else?<textarea name="msg" rows="3" placeholder="Your goals, current platforms, timelines…"></textarea></label>
+      <button class="btn btn-solid" type="submit" style="justify-content:center"><svg class="arrow"><use href="#wa"/></svg> Send on WhatsApp</button>
+      <p class="note" id="note" aria-live="polite">Opens WhatsApp with your message ready to send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:#0f0507;color:rgba(243,230,214,.65);padding:64px 0 34px;font-size:14px}
+.f-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.f-top p{font-size:clamp(28px,3vw,40px);color:var(--cream);font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-top:18px}
+.f-top p em{font-family:"Instrument Serif",serif;font-weight:400;color:var(--rose)}
+.f-cols{display:flex;gap:56px;flex-wrap:wrap}
+.f-cols h4{color:var(--cream);font-weight:600;font-size:14px;margin-bottom:10px}
+.f-cols a{display:block;padding:3px 0;transition:color .3s}.f-cols a:hover{color:#fff}
+.f-word{font-weight:600;font-size:clamp(64px,15vw,210px);letter-spacing:-.04em;line-height:.85;margin-top:48px;white-space:nowrap;overflow:hidden;background:linear-gradient(100deg,rgba(243,230,214,.05) 30%,rgba(231,185,166,.35) 50%,rgba(243,230,214,.05) 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 7s linear infinite}
+.f-base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:20px;font-size:13px}
+/* sticky mobile WhatsApp bar */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:8px;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.mbar a{flex:1;justify-content:center;min-height:52px;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.mbar .wa{background:#1f8f4e;color:#fff}
+.mbar .au{flex:.8;background:var(--cream);color:var(--deep)}
+.mbar.off{transform:translateY(140%);opacity:0;pointer-events:none}
+@media (max-width:820px){.mbar{display:flex}footer{padding-bottom:96px}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div><a href="index.html" class="logo"><svg><use href="#m"/></svg>MISHRAM MEDIA</a><p>Let's make your brand <em>watchable.</em></p></div>
+      <div class="f-cols">
+        <div><h4>This page</h4><a href="#services">Services</a><a href="#process">Process</a><a href="#reels">Reels</a><a href="#faq">FAQ</a><a href="#contact">Free audit</a></div>
+        <div><h4>Main site</h4><a href="index.html">Home</a><a href="index.html#people">Worked with</a><a href="index.html#star">Talent management</a><a href="index.html#wins">Wins</a></div>
+        <div><h4>Follow</h4><a href="https://instagram.com/mishram.media" target="_blank" rel="noopener">Instagram</a><a href="https://instagram.com/filmybande" target="_blank" rel="noopener">Founder — @filmybande</a><a href="mailto:info@mishram.media">info@mishram.media</a></div>
+      </div>
+    </div>
+    <div class="f-word" aria-hidden="true">MISHRAM</div>
+    <div class="f-base"><span>© 2026 Mishram Media · India</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+<div class="mbar" id="mbar"><a class="btn wa" href="https://wa.me/919548278558?text=Hi%20Mishram%20Media!%20I'd%20like%20a%20free%20social%20media%20audit." target="_blank" rel="noopener"><svg class="arrow" style="width:18px;height:18px"><use href="#wa"/></svg> WhatsApp us</a><a class="btn au" href="#contact">Free audit</a></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+const safe=(name,fn)=>{try{fn()}catch(e){console.error(name,e)}};
+
+/* ---------- content ---------- */
+const BRANDS=["yash-raj-films","swiggy","canva","excel-entertainment","mamaearth","groww","swiggy-instamart","upstox","pilgrim","wondershare","cashkaro","kapiva","navi","pintola","avvatar","dermatouch","troovy","muuchstac"];
+const SERVICES=[
+ {img:"drive/podcast-table",t:"Strategy &",e:"content calendar",p:"We decide what your brand should say, to whom, and how often — so every post earns its place.",l:["Audit of your current profiles","Content pillars and recurring series","Monthly calendar, planned in advance","Hooks, formats and trends to ride"]},
+ {img:"drive/podcast-2",t:"On-ground",e:"shoots",p:"Our own crew comes to your store, office or location and shoots a month of content in a planned shoot day.",l:["Scripts and shot lists before the day","Direction for founders and staff","Camera, lights and sound handled","Reels, photos and BTS in one go"]},
+ {img:"drive/podcast-3",t:"Editing that",e:"holds attention",p:"Cut for the feed: strong first seconds, tight pacing, clean captions and covers that get the tap.",l:["Short-form reels and shorts","Carousels and static posts","Reel covers and thumbnails","Subtitles, sound and motion text"]},
+ {img:"drive/oolka-shoot",t:"Posting &",e:"community",p:"We publish on schedule and stay in the comments, so your page feels alive — not automated.",l:["Captions, hashtags and scheduling","Stories that keep you top of mind","Comment and DM management","Profile, highlights and bio upkeep"]},
+ {img:"work/pintola-branded-content",t:"Creator &",e:"influencer collabs",p:"Bring in faces people already trust, from a network of 500+ creators we've worked with.",l:["Creator shortlists that fit your brand","Collab reels and UGC-style content","Briefs, coordination and approvals","Campaigns across many creators"]},
+ {img:"work/swiggy-branded-content",t:"Ads &",e:"performance",p:"Put money behind what's already working, and learn faster from every rupee.",l:["Boosting your best organic posts","Testing creatives against each other","Audience and objective setup","Monthly reporting and next steps"]}
+];
+const STEPS=[
+ {t:"Discover &",e:"audit",p:"We study your brand, audience, competitors and your current pages — what's working and what's quietly costing you reach.",g:"An honest audit of your socials and a clear read on the opportunity."},
+ {t:"Strategy &",e:"calendar",p:"We set the content pillars, formats and posting rhythm, then plan the month — every idea written down before a camera comes out.",g:"A content strategy and a monthly calendar to approve."},
+ {t:"Shoot",e:"day",p:"Our crew arrives with scripts and shot lists. We direct you or your team on camera and capture reels, photos and BTS in one go.",g:"A month's worth of raw footage, shot properly."},
+ {t:"Edit &",e:"approve",p:"We cut reels, design carousels and covers, add subtitles and sound — then share everything with you for feedback before it goes live.",g:"Ready-to-post content, with your sign-off."},
+ {t:"Post, engage,",e:"report & scale",p:"We publish on schedule, manage comments, boost the winners and review the numbers with you — then plan the next month around what worked.",g:"A monthly performance review and the next month's plan."}
+];
+const MONTH=[["Strategy & calendar","Planned a month ahead, approved by you"],["Shoot days","Our crew on your set, with a plan"],["Edited reels, carousels & stories","Cut, captioned and covered for the feed"],["Posting & comment management","On schedule, and present in the replies"],["Creator collaborations","Faces from our 500+ network, when it fits"],["Monthly performance review call","What worked, what didn't, what's next"]];
+const REELS=[
+ ["DcgcwjOtOV0","10.1M","JJ Communication — behind the campaign"],["DMDF9alhveh","2M","Burger khayega"],["DdJOHR_NymF","636K","Bajre da sitta"],["DMx6tUFhou2","357K","Shah Rukh Khan ka fan hai"],["DPLyripAdJs","185K","10 rupee wala biscuit"],["Dc_2t0PzwSj","172K","Aree! — with Ali Fazal"],["Cxfe_VOPJPJ","153K","Bas itni si baat hai"],["Df9zHelNYn6","127K","From screen to set — Shakti Kapoor"],["DftuCYGNrhg","123K","Work, memories, brotherhood — Ali Fazal"],["DMxtjS9SvQu","122K","When the brand looks sus"],["DMF6MvRyG7Y","113K","When the brief suddenly changes"],["DMNZrgjByJ-","109K","When you market your services like this"],["DM419bIhCez","99.4K","Agency ne deadline puchi thi"],["DMIHeimBZ5n","78.6K","Bugatti trend gone wrong"],["DcyH9KVO_WP","23.3K","Troovy — behind the campaign"]
+];
+const ROLL=[["drive/tecno-3","Tecno store"],["drive/jj-shoot-2","JJ Communication"],["drive/troovy-2","Troovy office"],["drive/swiggy-shoot","Swiggy shoot"],["drive/oolka-2","Oolka on location"],["drive/shalu-team","Podcast day"],["drive/indian-astonhall","Indian Astonhall"],["drive/prabhjot-crew","Team Prabhjot"],["drive/prashant-6","Behind the camera"],["drive/swiggy-2","Swiggy, take two"],["drive/troovy-3","Troovy shoot"],["drive/lovekesh-2","Lovekesh Kataria"],["drive/shakti-kapoor-4","Script reading"],["drive/kaka","With Kaka"],["drive/astonhall-team","The Astonhall crew"],["drive/podcast-table","Planning table"],["drive/mirzapur-cast","Mirzapur promotions"],["drive/prashant-team","The crew"]];
+const PEOPLE=[["Ali Fazal","creators/featured/ali-fazal"],["Shakti Kapoor","drive/shakti-kapoor-1"],["Lovekesh Kataria","creators/featured/lovekesh-kataria"],["Kaka","creators/kaka-reel"],["Nikita Kumawat","creators/nikita-kumawat"],["Zoya Jaan","creators/zoya-jaan"],["Vishnu Priya","creators/vishnu-priya"]];
+const FAQ=[
+ ["Which platforms do you manage?","Instagram is where most of our work lives, and the same short-form content is built to travel to YouTube Shorts, Facebook and other platforms your audience uses. We'll recommend where to focus after the audit."],
+ ["Do you shoot in my city?","Our crew shoots on location for brands. Tell us where you're based on WhatsApp and we'll tell you honestly how we'd plan your shoot days."],
+ ["How soon can we start?","It starts with a free audit call. Once we agree on a plan, we set a start date and the first shoot together — depending on your goals and our schedule."],
+ ["Do you work with founders and personal brands?","Yes. Founder-led content is one of the things we love most — our own founder posts as @filmybande. We help you find your voice on camera and turn your expertise into content."],
+ ["Can you run ads as well?","Yes. We can boost your best-performing posts, test different creatives and report on what's working, alongside the organic content we make."],
+ ["How do we get started?","Fill in the form below or message us on WhatsApp at +91 95482 78558. We'll look at your socials and set up a free audit call — no obligation."]
+];
+
+/* ---------- render ---------- */
+safe("render",()=>{
+ const lc=BRANDS.map((b,i)=>`<div class="lc shine" style="--d:${(i%6)*.9}s"><img src="media/brands/${b}-color.png" alt="${esc(b.replace(/-/g," "))}" loading="lazy"></div>`);
+ const half=Math.ceil(lc.length/2), r1=lc.slice(0,half).join(""), r2=lc.slice(half).join("");
+ $("#row1").innerHTML=r1+r1+r1; $("#row2").innerHTML=r2+r2+r2;
+ const chk=`<svg><use href="#chk"/></svg>`;
+ $("#sv").innerHTML=SERVICES.map((s,i)=>`<article class="svc reveal" style="transition-delay:${(i%3)*.08}s"><div class="im shine"><img src="media/${s.img}.webp" alt="" loading="lazy"><span class="no">0${i+1}</span></div><div class="tx"><h3>${esc(s.t)} <em>${esc(s.e)}</em></h3><p>${esc(s.p)}</p><ul>${s.l.map(x=>`<li>${chk}<span>${esc(x)}</span></li>`).join("")}</ul></div></article>`).join("")+
+ `<article class="svc svc-wide reveal"><div class="im shine"><img src="media/drive/prashant-4.webp" alt="Founder Prashant Mishra on a content shoot" loading="lazy"><span class="no">07</span></div><div class="tx"><p class="eyebrow" style="color:var(--rose)">For founders</p><h3>Founder-led content &amp; <em>personal branding</em></h3><p>People follow people. We help founders show up on camera with confidence — your story, your opinions, your expertise — and turn it into content that builds trust in the brand behind you.</p><ul>${["Finding your voice and on-camera style","Talking-head reels, podcasts and BTS","Scripts and hooks written with you","Built by a founder who posts himself"].map(x=>`<li>${chk}<span>${esc(x)}</span></li>`).join("")}</ul><a class="ig-link" href="https://instagram.com/filmybande" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>See how our founder does it — @filmybande</a></div></article>`;
+ $("#steps").insertAdjacentHTML("beforeend",STEPS.map((s,i)=>`<li class="step reveal"><span class="dot">${i+1}</span><h3>${esc(s.t)} <em>${esc(s.e)}</em></h3><p>${esc(s.p)}</p><div class="get"><b>You get</b><span>${esc(s.g)}</span></div></li>`).join(""));
+ $("#checks").innerHTML=MONTH.map(([b,s],i)=>`<li style="transition-delay:${i*.06}s"><span class="tick" style="transition-delay:${.2+i*.12}s">${chk}</span><span><b>${esc(b)}</b><small>${esc(s)}</small></span></li>`).join("");
+ $("#reelCards").innerHTML=REELS.map(([id,v,t])=>`<a class="r-card" data-cursor="WATCH" href="https://www.instagram.com/reel/${encodeURIComponent(id)}/" target="_blank" rel="noopener" aria-label="${esc(t+" — "+v+" views, watch on Instagram")}"><img src="media/covers/${encodeURIComponent(id)}.webp" alt="" loading="lazy"><span class="grad"></span><span class="r-views"><svg><use href="#play"/></svg>${esc(v)}</span><span class="r-play"><svg><use href="#play"/></svg></span><div class="r-meta"><b>${esc(t)}</b></div></a>`).join("");
+ const pr=ROLL.map(([f,c],i)=>`<figure class="print" style="--r:${((i*37)%9)-4}deg"><img src="media/${f}.webp" alt="${esc(c)}" loading="lazy"><p>${esc(c)}</p></figure>`);
+ const ph=Math.ceil(pr.length/2),p1=pr.slice(0,ph).join(""),p2=pr.slice(ph).join("");
+ $("#roll1").innerHTML=p1+p1+p1; $("#roll2").innerHTML=p2+p2+p2;
+ $("#cRow").innerHTML=PEOPLE.map(([n,f],i)=>`<figure class="unmask shine tilt" style="transition-delay:${i*.07}s"><img src="media/${f}.webp" alt="${esc(n)}" loading="lazy" style="transition-delay:${i*.07}s"><figcaption>${esc(n)}</figcaption></figure>`).join("");
+ $("#faqList").innerHTML=FAQ.map(([q,a],i)=>`<details class="reveal"${i===0?" open":""}><summary>${esc(q)}<i aria-hidden="true"></i></summary><p class="ans">${esc(a)}</p></details>`).join("");
+});
+
+/* split headings into words */
+safe("words",()=>$$("h2.words").forEach(h=>{
+ const walk=(node,em)=>[...node.childNodes].map(n=>n.nodeType===3?n.textContent.split(/(\s+)/).map(w=>w.trim()?`<span class="w"><span>${em?`<em>${esc(w)}</em>`:esc(w)}</span></span>`:w).join(""):n.tagName==="BR"?"<br>":walk(n,n.tagName==="EM")).join("");
+ h.innerHTML=walk(h,false);
+ $$(".w>span",h).forEach((s,i)=>s.style.transitionDelay=(i*.06)+"s");
+}));
+
+/* ---------- observers: reveal, unmask, words, counters ---------- */
+safe("observers",()=>{
+ if(!("IntersectionObserver" in window))return;
+ document.documentElement.classList.add("js");
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target)}),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+ $$(".reveal,.unmask,.words,.checks li").forEach(el=>io.observe(el));
+ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,end=+el.dataset.c,s=el.dataset.s||"";if(reduce){el.textContent=end.toLocaleString("en-IN")+s;return}const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1800),v=end*(1-Math.pow(1-k,3));el.textContent=Math.round(v).toLocaleString("en-IN")+s;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.5});
+ $$("[data-c]").forEach(el=>{if(!reduce)el.textContent="0"+(el.dataset.s||"");cio.observe(el)});
+});
+
+/* tilt */
+safe("tilt",()=>{if(fine&&!reduce)$$(".tilt").forEach(el=>{el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});el.addEventListener("pointerleave",()=>el.style.transform="")})});
+
+/* hero collage parallax (pointer + scroll) */
+safe("collage",()=>{
+ const col=$("#collage"),figs=$$("figure",col);if(reduce)return;
+ let mx=0,my=0;
+ const apply=()=>{const sy=Math.min(scrollY,innerHeight);figs.forEach(f=>{const d=+f.dataset.depth;f.style.setProperty("--tx",(mx*d)+"px");f.style.setProperty("--ty",(my*d-sy*d/140)+"px")})};
+ if(fine)addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;requestAnimationFrame(apply)},{passive:true});
+ addEventListener("scroll",()=>{if(scrollY<innerHeight*1.2)requestAnimationFrame(apply)},{passive:true});
+});
+
+/* timecode */
+safe("tc",()=>{const tc=$("#tc"),t0=performance.now();setInterval(()=>{const s=Math.floor((performance.now()-t0)/1000);tc.textContent=[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(v=>String(v).padStart(2,"0")).join(":")},500)});
+
+/* process line follows scroll */
+safe("steps",()=>{
+ const ol=$("#steps"),items=$$(".step",ol);
+ const upd=()=>{const r=ol.getBoundingClientRect(),mid=innerHeight*.55;const h=Math.max(0,Math.min(r.height-44,mid-r.top-22));ol.style.setProperty("--bh",h+"px");items.forEach(it=>{const ir=it.getBoundingClientRect();it.classList.toggle("on",ir.top+30<mid)})};
+ addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});addEventListener("resize",upd);upd();
+});
+
+/* reel slider */
+safe("reels",()=>{
+ if(!fine)$("#rHint").textContent="15 reels · swipe, or use the arrows";
+ const sc=$("#reelCards"),prog=$("#rProg"),step=()=>sc.querySelector(".r-card").getBoundingClientRect().width+14;let hold=false;
+ $("#rPrev").onclick=()=>sc.scrollBy({left:-step()*2,behavior:"smooth"});$("#rNext").onclick=()=>{if(sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)sc.scrollTo({left:0,behavior:"smooth"});else sc.scrollBy({left:step()*2,behavior:"smooth"})};
+ sc.addEventListener("pointerenter",()=>hold=true);sc.addEventListener("pointerleave",()=>hold=false);
+ sc.addEventListener("focusin",()=>hold=true);sc.addEventListener("focusout",()=>hold=false);
+ sc.addEventListener("touchstart",()=>{hold=true;clearTimeout(sc._t);sc._t=setTimeout(()=>hold=false,6000)},{passive:true});
+ const pu=()=>{const m=sc.scrollWidth-sc.clientWidth;prog.style.width=(m>0?(sc.clientWidth+sc.scrollLeft)/sc.scrollWidth*100:100)+"%"};sc.addEventListener("scroll",pu,{passive:true});pu();addEventListener("resize",pu);
+ if(!reduce)setInterval(()=>{if(hold||document.hidden)return;const r=sc.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)sc.scrollTo({left:0,behavior:"smooth"});else sc.scrollBy({left:step(),behavior:"smooth"})},2800);
+ sc.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();$("#rNext").click()}if(e.key==="ArrowLeft"){e.preventDefault();$("#rPrev").click()}});
+});
+
+/* videos: play only in view */
+safe("videos",()=>{
+ const v=$("#showreel"),sb=$("#soundBtn");
+ sb.addEventListener("click",()=>{v.muted=!v.muted;sb.textContent=v.muted?"Sound on":"Sound off";sb.setAttribute("aria-pressed",String(!v.muted));v.play().catch(()=>{})});
+ [v,...$$(".clips video")].forEach(vd=>new IntersectionObserver(([e])=>{if(e.isIntersecting){if(vd.preload==="none")vd.preload="auto";if(!reduce||vd===v)vd.play().catch(()=>{})}else vd.pause()},{threshold:.25}).observe(vd));
+});
+
+/* cursor */
+safe("cursor",()=>{
+ const cur=$("#cur"),cl=$("#curLab");if(!fine)return;let x=-50,y=-50,cx=-50,cy=-50;addEventListener("pointermove",e=>{x=e.clientX;y=e.clientY},{passive:true});
+ (function loop(){cx+=(x-cx)*.25;cy+=(y-cy)*.25;cur.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)})();
+ document.addEventListener("pointerover",e=>{const t=e.target.closest("a,button,.print,.lc,input,select,textarea,summary,.tilt");cur.classList.toggle("big",!!t);const l=e.target.closest("[data-cursor]");cur.classList.toggle("lab",!!l);if(l)cl.textContent=l.dataset.cursor});
+});
+
+/* nav + mobile bar */
+safe("nav",()=>{
+ const nav=$("#nav"),mb=$("#menuBtn"),dr=$("#drawer"),bar=$("#mbar");let ly=0;
+ addEventListener("scroll",()=>{const y=scrollY;nav.classList.toggle("solid",y>30);nav.classList.toggle("hide",y>ly&&y>innerHeight&&!dr.classList.contains("open"));ly=y},{passive:true});
+ mb.addEventListener("click",()=>{const o=!dr.classList.contains("open");dr.classList.toggle("open",o);mb.setAttribute("aria-expanded",o)});
+ $$("#drawer a").forEach(a=>a.addEventListener("click",()=>{dr.classList.remove("open");mb.setAttribute("aria-expanded",false)}));
+ $$('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const t=a.getAttribute("href");const el=t.length>1&&$(t);if(!el)return;e.preventDefault();window.scrollTo({top:el.getBoundingClientRect().top+scrollY-(t==="#top"?0:64),behavior:reduce?"auto":"smooth"})}));
+ const contact=$("#contact");let cin=false;
+ new IntersectionObserver(([e])=>{cin=e.isIntersecting;tog()},{threshold:.15}).observe(contact);
+ const tog=()=>bar.classList.toggle("off",cin||scrollY<innerHeight*.6);addEventListener("scroll",tog,{passive:true});tog();
+});
+
+/* form → WhatsApp */
+safe("form",()=>{
+ const form=$("#form"),need=$("#need");let who="brand";
+ const OPTS={brand:["Full social media management","Shoots & editing","Creator / influencer collaborations","Ads & performance","A free audit first","Not sure yet"],founder:["Founder-led content / personal branding","Full social media management","Shoots & editing","A free audit first","Not sure yet"]};
+ function setWho(w){who=w;$$(".seg button").forEach(b=>{const on=b.dataset.w===w;b.classList.toggle("on",on);b.setAttribute("aria-checked",on)});$("#hLbl").textContent=w==="brand"?"Brand / company":"Your brand / Instagram";form.handle.placeholder=w==="brand"?"Brand name or @instagram":"@yourhandle";need.innerHTML=OPTS[w].map(o=>`<option>${esc(o)}</option>`).join("")}
+ $$(".seg button").forEach(b=>b.addEventListener("click",()=>setWho(b.dataset.w)));setWho("brand");
+ form.addEventListener("submit",e=>{e.preventDefault();let ok=true;["name","phone"].forEach(n=>{const bad=!form[n].value.trim();form[n].classList.toggle("bad",bad);if(bad)ok=false});const note=$("#note");
+  if(!ok){note.textContent="Please add your name and phone number.";return}
+  const msg=["Hi Mishram Media! I'm interested in social media management.",`I'm a ${who}.`,`Name: ${form.name.value.trim()}`,`Phone: ${form.phone.value.trim()}`,form.handle.value.trim()&&`${who==="brand"?"Brand":"Brand / Instagram"}: ${form.handle.value.trim()}`,`Need: ${need.value}`,form.msg.value.trim()&&`Note: ${form.msg.value.trim()}`].filter(Boolean).join("\n");
+  const a=document.createElement("a");a.href="https://wa.me/919548278558?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+  note.textContent="WhatsApp should open with your message — if not, message us at +91 95482 78558.";});
+});
+}
+</script>
+</body>
+</html>
